@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ledger of Vanished Things — a spot-the-difference hunt</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="book">
+  <header id="masthead">
+    <div id="title-block">
+      <h1>The Ledger of Vanished Things</h1>
+      <p id="subtitle">12 pages · 9 kinds of change · 5 modes · one ledger that remembers</p>
+    </div>
+    <div id="hud">
+      <div class="hud-cell"><span class="hud-label">Page</span><strong id="hud-page">—</strong></div>
+      <div class="hud-cell big"><span class="hud-label">Found</span><strong id="hud-found">0 / 7</strong><span id="hud-remain">7 remain</span></div>
+      <div class="hud-cell"><span class="hud-label">Time</span><strong id="hud-time">2:30</strong></div>
+      <div class="hud-cell"><span class="hud-label">Score</span><strong id="hud-score">0</strong></div>
+      <div class="hud-cell"><span class="hud-label">Ink</span><strong id="hud-ink">●●○</strong></div>
+    </div>
+  </header>
+  <div id="timer-track"><div id="timer-fill"></div></div>
+  <main id="stage">
+    <canvas id="board" width="1248" height="572"></canvas>
+    <section id="overlay" hidden>
+      <div id="overlay-card">
+        <h2 id="overlay-title">The Ledger of Vanished Things</h2>
+        <p id="overlay-body"></p>
+        <div id="overlay-actions"></div>
+        <div id="overlay-ledger"></div>
+      </div>
+    </section>
+  </main>
+  <footer id="ledger-strip">
+    <div id="kind-chips" aria-label="Ledger tallies by kind of change"></div>
+    <p id="message">Click a difference on either print. The ledger is watching what you miss.</p>
+    <nav id="controls">
+      <button id="btn-hint" type="button">Hint (H) · 2 ink</button>
+      <button id="btn-lens" type="button">Lens (Z)</button>
+      <button id="btn-pause" type="button">Pause (P)</button>
+      <button id="btn-menu" type="button">Pages &amp; Modes</button>
+      <button id="btn-mute" type="button">Sound (M)</button>
+    </nav>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
